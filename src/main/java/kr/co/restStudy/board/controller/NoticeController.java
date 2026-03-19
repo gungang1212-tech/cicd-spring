@@ -21,7 +21,7 @@ import kr.co.restStudy.board.dto.ResBoardDTO;
 import kr.co.restStudy.board.service.BoardService;
 import kr.co.restStudy.member.dto.ResLoginDTO;
 import lombok.RequiredArgsConstructor;
-
+// commit 용
 @RestController
 @RequestMapping("/api/board/notice")
 @RequiredArgsConstructor
